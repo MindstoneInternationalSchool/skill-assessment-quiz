@@ -1,0 +1,15 @@
+lang en
+[  0.72-  5.92]  Hi, I'm Chef Nazni. For the past two and a half years, I've been running a tea house
+    Hi,@0.72-1.24 I'm@1.64-1.76 Chef@1.76-1.94 Nazni.@1.94-2.44 For@3.28-3.38 the@3.38-3.50 past@3.50-3.64 two@3.64-3.84 and@3.84-3.94 a@3.94-4.16 half@4.16-4.22 years,@4.22-4.50 I've@4.50-4.74 been@4.74-4.90 running@4.90-5.24 a@5.24-5.54 tea@5.54-5.70 house@5.70-5.92
+[  5.92- 10.82]  here in Jaipur. When I started the cafe, I never really thought about documenting
+    here@5.92-6.16 in@6.16-6.42 Jaipur.@6.42-6.74 When@7.24-7.38 I@7.38-7.52 started@7.52-7.78 the@7.78-8.00 cafe,@8.00-8.26 I@8.60-8.78 never@8.78-9.46 really@9.46-9.78 thought@9.78-10.02 about@10.02-10.28 documenting@10.28-10.82
+[ 10.82- 16.66]  the journey or sharing it with the world. I was busy figuring out things, learning
+    the@10.82-11.02 journey@11.02-11.32 or@11.32-11.62 sharing@11.62-11.98 it@11.98-12.24 with@12.24-12.52 the@12.52-12.66 world.@12.66-12.98 I@13.70-13.94 was@13.94-14.14 busy@14.14-14.44 figuring@14.44-14.80 out@14.80-15.08 things,@15.08-15.56 learning@16.32-16.66
+[ 16.66- 21.10]  as I went and enjoying the process of building. But this time, I'm starting
+    as@16.66-17.08 I@17.08-17.26 went@17.26-17.48 and@17.48-17.86 enjoying@17.86-18.24 the@18.24-18.44 process@18.44-18.74 of@18.74-18.96 building.@18.96-19.26 But@19.80-20.02 this@20.02-20.24 time,@20.24-20.50 I'm@20.62-20.82 starting@20.82-21.10
+[ 21.10- 28.36]  something new and love to share it with all of you. As of me, I'm a chef, a foodie,
+    something@21.10-21.48 new@21.48-21.84 and@21.84-22.76 love@22.76-23.36 to@23.36-23.56 share@23.56-23.76 it@23.76-23.92 with@23.92-24.06 all@24.06-24.26 of@24.26-24.42 you.@24.42-24.68 As@25.50-25.86 of@25.86-26.06 me,@26.06-26.28 I'm@26.62-26.82 a@26.82-26.98 chef,@26.98-27.18 a@27.82-27.90 foodie,@27.90-28.36
+[ 28.36- 33.80]  a fitness enthusiast. I also happen to love skiing, mountaineering, pretty much
+    a@28.36-28.70 fitness@28.70-29.00 enthusiast.@29.00-29.64 I@30.02-30.02 also@30.02-30.40 happen@30.40-30.70 to@30.70-30.94 love@30.94-31.12 skiing,@31.12-31.56 mountaineering,@32.20-32.78 pretty@33.32-33.52 much@33.52-33.80
+[ 33.80- 39.58]  everything and anything that involves little adventure. Welcome to my world.
+    everything@33.80-34.38 and@34.38-34.68 anything@34.68-35.14 that@35.14-35.38 involves@35.38-36.08 little@36.08-36.62 adventure.@36.62-37.26 Welcome@38.60-38.80 to@38.80-39.06 my@39.06-39.22 world.@39.22-39.58

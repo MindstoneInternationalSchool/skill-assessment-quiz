@@ -1,0 +1,12 @@
+{
+  "_comment": "Map beats to footage once the Mac folder is reachable. 'in' = source in-point (s). Beats left out become labelled gaps.",
+  "_music": {"path": "/Users/USER/Desktop/Nazneem/Audio/MUSIC_TRACK.wav", "in": 0, "dur": 180, "bed_db": -12, "duck_db": -24},
+  "_sfx": {
+    "pour":        ["/Users/USER/Desktop/Nazneem/Audio/SFX_tea_pour.wav", 0.0, -14],
+    "pivot_riser": ["/Users/USER/Desktop/Nazneem/Audio/SFX_riser.wav", 18.9, -12],
+    "pivot_whoosh":["/Users/USER/Desktop/Nazneem/Audio/SFX_whoosh.wav", "pivot_new", -10],
+    "ski_whoosh":  ["/Users/USER/Desktop/Nazneem/Audio/SFX_whoosh_soft.wav", "skiing", -14],
+    "wind":        ["/Users/USER/Desktop/Nazneem/Audio/SFX_mountain_wind.wav", "mountain", -20],
+    "end_whoosh":  ["/Users/USER/Desktop/Nazneem/Audio/SFX_whoosh.wav", "hero_close", -12]
+  }
+}
